@@ -1,6 +1,6 @@
-BetSync is a decentralized synchronized betting pools platform built on the Stacks blockchain using Clarity smart contracts.
-=======
-BetSync enables users to create and participate in binary outcome betting pools with transparent, automated payouts and real-time odds calculation. Perfect for prediction markets, sports betting, and community-driven wagering.
+MixMint is a decentralized synchronized betting pools platform built on the Stacks blockchain using Clarity smart contracts.
+
+MixMint enables users to create and participate in binary outcome betting pools with transparent, automated payouts and real-time odds calculation. Perfect for prediction markets, sports betting, and community-driven wagering.
 🚀 Features
 Core Functionality
 
